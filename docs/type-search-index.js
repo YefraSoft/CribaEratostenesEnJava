@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"src","l":"main"},{"p":"src.interfaces","l":"PrimeNumberSearch"},{"p":"src.services","l":"PrimeService"},{"p":"src.algorithms","l":"SieveOfEratos"}];updateSearchResults();
