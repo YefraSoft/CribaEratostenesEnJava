@@ -50,6 +50,3 @@ La interfaz `PrimeNumberSearch` es específica y no obliga a implementar método
 #### D - Dependency Inversion Principle (DIP)
 
 `PrimeService` depende de la abstracción (`PrimeNumberSearch`), no de una implementación concreta.
-
-**Conclusión:**  
-El código cumple con los principios SOLID, lo que facilita su mantenimiento, escalabilidad y comprensión.
